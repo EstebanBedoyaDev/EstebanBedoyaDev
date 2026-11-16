@@ -10,11 +10,11 @@ actually enjoy using.
 
 ### 🛠️ Tech stack
 
-**Languages:** TypeScript · JavaScript · Python · Java · SQL
-**Frontend:** React · Vite · Tailwind CSS · TanStack Query · Mantine
-**Backend:** FastAPI · NestJS · SQLAlchemy · TypeORM
-**Databases:** MySQL · PostgreSQL
-**Tools:** Git · GitHub Actions · Docker · Netlify · Google Apps Script
+- **Languages:** TypeScript · JavaScript · Python · Java · SQL
+- **Frontend:** React · Vite · Tailwind CSS · TanStack Query · Mantine
+- **Backend:** FastAPI · NestJS · SQLAlchemy · TypeORM
+- **Databases:** MySQL · PostgreSQL
+- **Tools:** Git · GitHub Actions · Docker · Netlify · Google Apps Script
 
 ### 🚀 Featured projects
 

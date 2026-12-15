@@ -10,19 +10,17 @@ actually enjoy using.
 
 ### 🛠️ Tech stack
 
-- **Languages:** TypeScript · JavaScript · Python · Java · SQL
-- **Frontend:** React · Vite · Tailwind CSS · TanStack Query · Mantine
-- **Backend:** FastAPI · NestJS · SQLAlchemy · TypeORM
-- **Databases:** MySQL · PostgreSQL
-- **Tools:** Git · GitHub Actions · Docker · Netlify · Google Apps Script
+- **Languages:** Python · Java
+- **Backend:** FastAPI
+- **Frontend:** React
+- **Database:** MySQL
+- **Tools:** Git · Docker
 
-### 🚀 Featured projects
+### 🚀 Featured project
 
 | Project | What it does | Stack |
 | ------- | ------------ | ----- |
-| **SGIR Risk Dashboard** | Live, editable ISO 31000 risk-management dashboard synced two-way with Google Sheets. Deployed on Netlify behind a password gate. | JavaScript · Apps Script · Netlify Edge Functions |
-| **Action Plan Platform** | Replaces a palm-oil mill's audit-finding spreadsheets with automatic overdue tracking, evidence approval, KPIs and an Excel importer. | FastAPI · MySQL · React · TypeScript |
-| **FlowDesk** | Internal help-desk system that routes tickets to the right department by category. | NestJS · PostgreSQL · React · Tailwind |
+| **[Action Plan Platform](https://github.com/EstebanBedoyaDev/plataforma-planes-accion)** | Replaces a palm-oil mill's audit-finding spreadsheets with automatic overdue tracking, approver sign-off, dashboards, an Excel importer and contractor compliance tracking. In production and used by the client. | FastAPI · MySQL · React |
 
 ### 📫 Contact
 
